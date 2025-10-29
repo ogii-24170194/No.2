@@ -1,0 +1,40 @@
+# 通貨換算アプリ 操作マニュアル（CUI版）
+
+---
+
+## 🧩 アプリ概要
+このアプリは、外部API **Exchange Rate API** を利用して、  
+日本円（JPY）、韓国ウォン（KRW）、シンガポールドル（SGD）の間で  
+リアルタイムの為替換算を行うPythonプログラムです。
+
+対応パターン：
+1. 円 → ウォン  
+2. 円 → シンガポールドル  
+3. ウォン → 円  
+4. シンガポールドル → 円  
+
+---
+
+## 🛠 必要環境
+- Python 3.8 以上  
+- インターネット接続環境  
+- Exchange Rate API のAPIキー  
+
+---
+
+## ⚙️ APIキーの準備
+
+### ① APIキーの取得
+1. [https://www.exchangerate-api.com](https://www.exchangerate-api.com) にアクセス  
+2. 無料アカウントを登録  
+3. ダッシュボードで **APIキー** を確認（例：`ecd6ba46a78131821461252a`）
+
+---
+
+### 💡 手順
+1. Pythonファイル（例：`currency_converter_direct.py`）を作成  
+2. 冒頭の設定欄にAPIキーを直接記述する（`API_KEY = "..."`）  
+3. ファイルを保存  
+4. コマンドプロンプトやターミナルで以下を実行：
+   ```bash
+   python currency_converter_direct.py
